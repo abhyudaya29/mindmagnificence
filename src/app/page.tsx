@@ -19,8 +19,8 @@ export default function Home() {
         }}
       />
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-brand-primary/5 py-24 sm:py-32 flex flex-col items-center text-center">
-        <div className="absolute inset-0 z-0 opacity-60">
+      <section className="relative overflow-hidden bg-black py-24 sm:py-32 flex flex-col items-center text-center rounded-3xl mx-2 mt-2 sm:mx-4 sm:mt-4 shadow-xl">
+        <div className="absolute inset-0 z-0">
           <video 
             autoPlay 
             loop 
@@ -31,12 +31,13 @@ export default function Home() {
             <source src="/hero-background.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
+          <div className="absolute inset-0 bg-black/60"></div>
         </div>
         <div className="container mx-auto px-4 relative z-10 max-w-3xl">
-          <h1 className="mb-6 font-serif text-5xl sm:text-7xl font-medium tracking-tight text-brand-primary">
+          <h1 className="mb-6 font-serif text-5xl sm:text-7xl font-semibold tracking-tight text-white drop-shadow-2xl">
             Grow through what you go through.
           </h1>
-          <p className="mb-10 text-lg sm:text-xl text-foreground/80 leading-relaxed">
+          <p className="mb-10 text-lg sm:text-xl text-white/90 drop-shadow-md leading-relaxed">
             Welcome to Mind Magnificence. We provide a calm, safe, and confidential space to explore your inner world, overcome challenges, and find your path to healing.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
