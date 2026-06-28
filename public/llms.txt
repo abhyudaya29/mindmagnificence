@@ -1,0 +1,24 @@
+# Mind Magnificence Mental Health
+
+This is the official website for Mind Magnificence Mental Health, a private psychology practice founded by Dr. Jane Doe (PSY12345).
+
+## About the Practice
+Mind Magnificence provides compassionate, evidence-based therapy and counseling for individuals and couples. The practice specializes in anxiety, stress management, depression, and life transitions.
+
+## Services Offered
+- Individual Therapy: One-on-one sessions focused on personal growth.
+- Couples Counseling: Relationship strengthening and communication building using evidence-based methods (e.g., Gottman Method).
+- Anxiety & Stress Management: Practical coping strategies using CBT and mindfulness.
+- Depression Support: Finding hope and building resilience.
+
+## Contact Information
+- Website: https://mindmagnificence.com
+- Email: hello@mindmagnificence.com
+- Note: This is not a crisis service. For emergencies, please call 911 or the Suicide & Crisis Lifeline at 988.
+
+## Authoritative Pages
+- Home: https://mindmagnificence.com
+- Services: https://mindmagnificence.com/services
+- FAQ: https://mindmagnificence.com/faq
+- About Dr. Jane Doe: https://mindmagnificence.com/about
+- Book a Consultation: https://mindmagnificence.com/contact
